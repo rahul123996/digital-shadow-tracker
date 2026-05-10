@@ -1,0 +1,30 @@
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+
+# Secrets
+serviceAccountKey.json
+backend/serviceAccountKey.json
+*.json
+
+# Env files
+.env
+.env.local
+
+# Build artifacts
+dist/
+build/
+.next/
+out/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
